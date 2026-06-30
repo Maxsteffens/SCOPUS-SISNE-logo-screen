@@ -1,3 +1,4 @@
+<img width="1200" height="1600" alt="TesteMonitorVGA" src="https://github.com/user-attachments/assets/ec5b817a-5e78-4be1-8d66-65c594bf9815" />
 # 🖥️ Teste de Monitores VGA CRT - Recriação Histórica do SISNE (Scopus/Itautec)
 
 Este projeto utiliza um microcontrolador **ESP32 (Wemos D1 R32)** e a biblioteca **FabGL** para gerar um sinal gráfico VGA nativo de 16 cores (640x480 @ 60Hz). O software foi desenvolvido especificamente para testes, calibração e exibição pública de monitores de tubo (CRT) pertencentes ao acervo de memória institucional e preservação digital.
